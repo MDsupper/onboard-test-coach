@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+*.keystore
+*.jks
+local.properties
+.clasp.json
+credentials*.json
+token*.json
+
+# Dependencies
+node_modules/
+
+# Exports, databases, build artifacts
+exports/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.ods
+*.pdf
+*.sqlite
+*.sqlite3
+*.db
+dist/
+build/
+coverage/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,17 @@
+{
+  "name": "coach-database-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Programmatic Google Sheets database generator for fitness coaching (Apps Script V8 + Node test gates A-F)",
+  "scripts": {
+    "test": "node --test test/phaseA.schema.test.js test/phaseB.skeleton.test.js test/phaseC.onboarding.test.js test/phaseD.demo.test.js test/phaseE.analytics.test.js test/phaseF.summary.test.js",
+    "test:a": "node --test test/phaseA.schema.test.js",
+    "test:b": "node --test test/phaseB.skeleton.test.js",
+    "test:c": "node --test test/phaseC.onboarding.test.js",
+    "test:d": "node --test test/phaseD.demo.test.js",
+    "test:e": "node --test test/phaseE.analytics.test.js",
+    "test:f": "node --test test/phaseF.summary.test.js",
+    "check:v2-parity": "node scripts/check-v2-parity.js"
+  }
+}
